@@ -1,11 +1,10 @@
 # View Tutorial
 
-
 ## ImageView
 
 ### `android:scaleType`
 
-[codes](../../app/src/main/java/me/li2/android/tutorial/View)
+[codes](../blob/master/app/src/main/java/me/li2/android/tutorial/View)
 
 | ScaleType      | Summary                                                                                                                         |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------|
@@ -17,4 +16,4 @@
 
 | 1x                                                              | 0.5x                                                                | 1.5x                                                                |
 |-----------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|
-| ![1x](ImageViewScaleType/view_imageview_scaletype_1_height.jpg) | ![0.5x](ImageViewScaleType/view_imageview_scaletype_0p5_height.jpg) | ![0.5x](ImageViewScaleType/view_imageview_scaletype_1p5_height.jpg) |
+| ![1x](../blob/master/README/View/ImageViewScaleType/view_imageview_scaletype_1_height.jpg) | ![0.5x](../blob/master/README/View/ImageViewScaleType/view_imageview_scaletype_0p5_height.jpg) | ![0.5x](../blob/master/README/View/ImageViewScaleType/view_imageview_scaletype_1p5_height.jpg) |
